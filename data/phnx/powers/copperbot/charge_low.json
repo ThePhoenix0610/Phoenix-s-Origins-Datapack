@@ -1,0 +1,65 @@
+{
+    "hidden": true,
+    "type": "origins:multiple",
+    "key0": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:equipped_item",
+                    "equipment_slot": "mainhand",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "tag": "phnx:fuel_low"
+                        }
+                    }
+                },
+                {
+                    "type": "origins:resource",
+                    "resource": "phnx:copperbot/resource",
+                    "comparison": "<",
+                    "compare_to": 100
+                },
+                {
+                    "type": "origins:sneaking",
+                    "inverted": true
+                }
+            ]
+        },
+        "type": "origins:active_self",
+        "entity_action": {
+            "type": "origins:and",
+            "actions": [
+                {
+                    "type": "origins:equipped_item_action",
+                    "equipment_slot": "mainhand",
+                    "item_action": {
+                        "type": "origins:consume",
+                        "amount": 1
+                    }
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "resource change @s phnx:copperbot/resource 1"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "/playsound minecraft:item.flintandsteel.use player @a[distance=..16] ~ ~ ~"
+                },
+                {
+                    "type": "origins:feed",
+                    "nutrition": 2,
+                    "saturation": 2
+                }
+            ]
+        },
+        "cooldown": 1,
+        "hud_render": {
+            "should_render": false
+        },
+        "key": {
+            "key": "key.use"
+        }
+    }
+}

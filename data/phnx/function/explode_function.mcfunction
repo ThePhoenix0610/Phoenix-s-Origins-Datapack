@@ -1,0 +1,4 @@
+resource change @s phnx:copperbot/resource -45
+summon creeper ~ ~ ~ {Fuse:0,powered:1,CustomName:"\"an emergency self destruct\""}
+summon firework_rocket ~ ~1 ~ {LifeTime:0,FireworksItem:{id:firework_rocket,Count:1,tag:{Fireworks:{Flight:3,Explosions:[{Type:1,Flicker:1,Trail:1,Colors:[I;6719955],FadeColors:[I;14602026]},{Type:1,Flicker:1,Trail:1,Colors:[I;14602026],FadeColors:[I;6719955]},{Type:1,Flicker:0,Trail:0,Colors:[I;15790320],FadeColors:[I;15790320]},{Type:4,Flicker:0,Trail:1,Colors:[I;15790320],FadeColors:[I;15790320]}]}}}}
+playsound minecraft:entity.lightning_bolt.thunder player @a[distance=..16] ~ ~ ~

@@ -1,0 +1,48 @@
+{
+    "name": "Photosynthesis",
+    "description": "Stomach? what's that? \"You lack the need to eat, you recharge using the sun\"",
+    "type": "origins:multiple",
+    "prevent_eating": {
+        "type": "origins:prevent_item_use",
+        "item_condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:food"
+                },
+                {
+                    "inverted": true,
+                    "type": "origins:ingredient",
+                    "ingredient": {
+                        "tag": "origins:ignore_diet"
+                    }
+                }
+            ]
+        }
+    },
+    "suneating": {
+        "condition": {
+            "type": "origins:exposed_to_sun"
+        },
+        "type": "origins:action_over_time",
+        "interval": 40,
+        "entity_action": {
+            "type": "origins:and",
+            "actions": [
+                {
+                    "type": "origins:if_else",
+                    "condition": {
+                        "type": "origins:food_level",
+                        "comparison": "<=",
+                        "compare_to": 19
+                    },
+                    "if_action": {
+                        "type": "origins:feed",
+                        "saturation": 1,
+                        "nutrition": 2.5
+                    }
+                }
+            ]
+        }
+    }
+}

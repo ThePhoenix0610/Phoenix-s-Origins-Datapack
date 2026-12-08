@@ -1,0 +1,12 @@
+{
+	"type": "origins:resource",
+	"name": "Battery Powered",
+	"description": "you survive on a battery, the energy goes down over time and if it 0% you cannot move or see.",
+	"min": 0,
+	"max": 100,
+	"hud_render": {
+		"should_render": true,
+		"sprite_location": "bars:textures/gui/bars.png",
+		"bar_index": 0
+	}
+}

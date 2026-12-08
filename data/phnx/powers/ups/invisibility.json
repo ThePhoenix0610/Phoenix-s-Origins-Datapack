@@ -1,0 +1,11 @@
+{
+    "name": "Invisibility",
+    "description": "Huh!? Where are you now!? I can't tell you what this thing does if I can't see you!",
+    "condition": {
+        "type": "origins:power_active",
+        "power": "*:ups/phantomize"
+    },
+    "type": "origins:invisibility",
+    "render_armor": true,
+    "render_outline": true
+}

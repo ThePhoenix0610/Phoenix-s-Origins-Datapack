@@ -1,0 +1,53 @@
+{
+    "name": "Day Weakness",
+    "description": "When exposed to daylight, you began to fume, making you weaker",
+    "type": "origins:multiple",
+    "key0": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:daytime"
+                },
+                {
+                    "type": "origins:exposed_to_sun"
+                }
+            ]
+        },
+        "type": "origins:conditioned_attribute",
+        "modifier": {
+            "attribute": "minecraft:generic.attack_damage",
+            "operation": "add_value",
+            "id": "phnx:weak_in_daylight",
+            "amount": -2
+        },
+        "tick_rate": 20,
+        "update_health": true
+    },
+    "key1": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:exposed_to_sun"
+                },
+                {
+                    "type": "origins:daytime"
+                }
+            ]
+        },
+        "type": "origins:particle",
+        "particle": "minecraft:smoke",
+        "frequency": 5,
+        "count": 10,
+        "speed": 0.05,
+        "spread": {
+            "x": 0.15,
+            "y": 0.5,
+            "z": 0.15
+        },
+        "offset_y": 1,
+        "visible_in_first_person": true,
+        "visible_while_invisible": true
+    }
+}

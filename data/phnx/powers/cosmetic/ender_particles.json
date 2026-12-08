@@ -1,0 +1,11 @@
+{
+    "name": "Ender cells",
+    "description": "you'll be emitting purple particles around you.",
+    "hidden": false,
+    "type": "origins:particle",
+    "particle": "minecraft:portal",
+    "frequency": 4,
+    "count": 15,
+    "speed": 0,
+    "offset_y": 0.5
+}

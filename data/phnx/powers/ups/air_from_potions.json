@@ -1,0 +1,17 @@
+{
+    "hidden": true,
+    "type": "apoli:action_on_item_use",
+    "entity_action": {
+        "type": "apoli:gain_air",
+        "value": 90
+    },
+    "item_action": {
+        "type": "apoli:nothing"
+    },
+    "item_condition": {
+        "type": "apoli:ingredient",
+        "ingredient": {
+            "item": "minecraft:potion"
+        }
+    }
+}

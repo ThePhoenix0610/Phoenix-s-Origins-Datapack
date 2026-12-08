@@ -1,0 +1,104 @@
+{
+    "name": "Snowball Magazine",
+    "description": "Reload your snowballs by standing in water, rain, or cold biomes, or by using a coolant item",
+    "type": "origins:multiple",
+    "waterregen": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:resource",
+                    "resource": "phnx:frostborn/resource",
+                    "comparison": "<",
+                    "compare_to": 20
+                },
+                {
+                    "type": "origins:or",
+                    "conditions": [
+                        { "type": "origins:in_rain" },
+                        {
+                            "type": "origins:biome",
+                            "condition": {
+                                "type": "origins:temperature",
+                                "comparison": "<=",
+                                "compare_to": 0.05
+                            }
+                        },
+                        {
+                            "type": "origins:fluid_height",
+                            "fluid": "minecraft:water",
+                            "comparison": ">=",
+                            "compare_to": 0.1
+                        }
+                    ]
+                }
+            ]
+        },
+        "type": "origins:action_over_time",
+        "interval": 10,
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "phnx:frostborn/resource",
+            "change": 1,
+            "operation": "add"
+        }
+    },
+    "itemregen": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:equipped_item",
+                    "equipment_slot": "mainhand",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": { "tag": "phnx:coolant" }
+                    }
+                },
+                {
+                    "type": "origins:resource",
+                    "resource": "phnx:frostborn/resource",
+                    "comparison": "<",
+                    "compare_to": 20
+                },
+                {
+                    "type": "origins:sneaking",
+                    "inverted": true
+                }
+            ]
+        },
+        "type": "origins:active_self",
+        "entity_action": {
+            "type": "origins:and",
+            "actions": [
+                {
+                    "type": "origins:equipped_item_action",
+                    "equipment_slot": "mainhand",
+                    "item_action": {
+                        "type": "origins:consume",
+                        "amount": 1
+                    }
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "resource change @s phnx:frostborn/resource 5"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "playsound minecraft:block.powder_snow.break player @a[distance=..16] ~ ~ ~"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "particle minecraft:snowflake ~ ~.67 ~ 0 0 0 0.1 20 force"
+                }
+            ]
+        },
+        "cooldown": 1,
+        "hud_render": {
+            "should_render": false
+        },
+        "key": {
+            "key": "key.use"
+        }
+    }
+}

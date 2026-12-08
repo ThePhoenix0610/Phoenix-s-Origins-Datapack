@@ -1,0 +1,13 @@
+{
+    "name": "Swim speed",
+    "description": "Your feet move faster when swimming reaching some speeds never seen before!",
+    "type": "origins:attribute",
+    "modifier": {
+        "attribute": "minecraft:generic.water_movement_efficiency",
+        "operation": "add_multiplied_base",
+        "name": "Additional swim speed",
+        "id": "phnx:swim_speed",
+        "amount": 1.5
+    },
+    "update_health": true
+}

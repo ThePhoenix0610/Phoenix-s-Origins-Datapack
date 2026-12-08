@@ -1,0 +1,6 @@
+{
+    "name": "Elytra",
+    "description": "You have wings now!",
+    "type": "origins:elytra_flight",
+    "render_elytra": true
+}

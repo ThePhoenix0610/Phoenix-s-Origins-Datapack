@@ -1,0 +1,209 @@
+{
+    "name": "Chewing",
+    "description": "''Nom nom nom, om nom!'' You can now chew/eat items that normally are toys for pets!",
+    "badges": [
+        {
+            "type": "origins:keybind",
+            "sprite": "origins:textures/gui/badge.png",
+            "text": "key.use"
+        }
+    ],
+    "type": "origins:multiple",
+    "key1": {
+        "condition": {
+            "inverted": true,
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "inverted": true,
+                    "type": "origins:sneaking"
+                },
+                {
+                    "type": "origins:food_level",
+                    "comparison": "<",
+                    "compare_to": 20
+                }
+            ]
+        },
+        "type": "origins:prevent_being_used",
+        "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+                "tag": "phnx:chewable"
+            }
+        },
+        "hands": [
+            "main_hand",
+            "off_hand"
+        ]
+    },
+    "key0": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:equipped_item",
+                    "equipment_slot": "mainhand",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "tag": "phnx:chewable"
+                        }
+                    }
+                },
+                {
+                    "type": "origins:food_level",
+                    "comparison": "<",
+                    "compare_to": 20
+                },
+                {
+                    "inverted": true,
+                    "type": "origins:sneaking"
+                }
+            ]
+        },
+        "type": "origins:active_self",
+        "entity_action": {
+            "type": "origins:and",
+            "actions": [
+                {
+                    "type": "origins:feed",
+                    "saturation": 1.68,
+                    "nutrition": 2
+                },
+                {
+                    "type": "origins:if_else",
+                    "condition": {
+                        "type": "origins:or",
+                        "conditions": [
+                            {
+                                "type": "origins:gamemode",
+                                "gamemode": "survival"
+                            },
+                            {
+                                "type": "origins:gamemode",
+                                "gamemode": "adventure"
+                            }
+                        ]
+                    },
+                    "if_action": {
+                        "type": "origins:equipped_item_action",
+                        "equipment_slot": "mainhand",
+                        "item_action": {
+                            "type": "origins:consume",
+                            "amount": 1
+                        }
+                    },
+                    "else_action": {
+                        "type": "origins:nothing"
+                    }
+                },
+                {
+                    "type": "origins:play_sound",
+                    "sound": "minecraft:entity.generic.eat",
+                    "volume": 1,
+                    "pitch": 1
+                },
+                {
+                    "type": "origins:emit_game_event",
+                    "event": "minecraft:eat"
+                },
+                {
+                    "type": "origins:chance",
+                    "chance": 0.9,
+                    "fail_action": {
+                        "type": "origins:play_sound",
+                        "sound": "minecraft:entity.player.burp",
+                        "volume": 2,
+                        "pitch": 0.5
+                    },
+                    "success_action": {
+                        "type": "origins:play_sound",
+                        "sound": "minecraft:entity.player.burp",
+                        "volume": 1,
+                        "pitch": 1
+                    }
+                },
+                {
+                    "type": "origins:if_else",
+                    "condition": {
+                        "type": "origins:equipped_item",
+                        "equipment_slot": "mainhand",
+                        "item_condition": {
+                            "type": "origins:ingredient",
+                            "ingredient": {
+                                "item": "minecraft:stick"
+                            }
+                        }
+                    },
+                    "if_action": {
+                        "type": "origins:execute_command",
+                        "command": "/execute as @s at @s anchored eyes positioned ^ ^ ^1 run particle minecraft:item stick ~ ~ ~ 0.1 0.3 0.1 0 4 force"
+                    },
+                    "else_action": {
+                        "type": "origins:if_else",
+                        "condition": {
+                            "type": "origins:equipped_item",
+                            "equipment_slot": "mainhand",
+                            "item_condition": {
+                                "type": "origins:ingredient",
+                                "ingredient": {
+                                    "item": "minecraft:bamboo"
+                                }
+                            }
+                        },
+                        "if_action": {
+                            "type": "origins:execute_command",
+                            "command": "/execute as @s at @s anchored eyes positioned ^ ^ ^1 run particle minecraft:item bamboo ~ ~ ~ 0.1 0.3 0.1 0 4 force"
+                        },
+                        "else_action": {
+                            "type": "origins:if_else",
+                            "condition": {
+                                "type": "origins:equipped_item",
+                                "equipment_slot": "mainhand",
+                                "item_condition": {
+                                    "type": "origins:ingredient",
+                                    "ingredient": {
+                                        "tag": "minecraft:wool"
+                                    }
+                                }
+                            },
+                            "if_action": {
+                                "type": "origins:execute_command",
+                                "command": "/execute as @s at @s anchored eyes positioned ^ ^ ^1 run particle minecraft:item string ~ ~ ~ 0.1 0.3 0.1 0 4 force"
+                            },
+                            "else_action": {
+                                "type": "origins:if_else",
+                                "condition": {
+                                    "type": "origins:equipped_item",
+                                    "equipment_slot": "mainhand",
+                                    "item_condition": {
+                                        "type": "origins:ingredient",
+                                        "ingredient": [
+                                            
+                                            {
+                                                "item": "minecraft:bone"
+                                            }
+                                        ]
+                                    }
+                                },
+                                "if_action": {
+                                    "type": "origins:execute_command",
+                                    "command": "/execute as @s at @s anchored eyes positioned ^ ^ ^1 run particle minecraft:item bone ~ ~ ~ 0.1 0.3 0.1 0 4 force"
+                                },
+                                "else_action": {
+                                    "type": "origins:nothing"
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        "cooldown": 32,
+        "key": {
+            "key": "key.use",
+            "continuous": true
+        }
+    }
+}

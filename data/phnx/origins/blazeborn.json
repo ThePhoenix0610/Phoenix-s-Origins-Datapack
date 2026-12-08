@@ -1,0 +1,21 @@
+{
+    "name": "Blazeborn",
+    "description": "You burn bright, hit harder against the crispy ones, and float like a feather… but take a shower and it’s game over",
+    "powers": [
+        "phnx:ups/slowfall",
+        "phnx:ups/fire_immunity",
+        "phnx:ups/fire_power",
+        "phnx:ups/fireball",
+        "phnx:ups/levitation",
+        "phnx:ups/lava_swim",
+        "phnx:ups/burner",
+        "phnx:downs/8hp",
+        "phnx:downs/water_vulnerability",
+        "phnx:cosmetic/flame_particles"
+    ],
+    "icon": {
+        "id": "minecraft:blaze_powder"
+    },
+    "order": 0,
+    "impact": 3
+}

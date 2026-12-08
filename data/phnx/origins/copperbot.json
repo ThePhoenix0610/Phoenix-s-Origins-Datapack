@@ -1,0 +1,33 @@
+{
+	"name": "Copper Robot",
+	"description": "you are a robot made of copper, you survive on a battery and you must charge it instead of eating food.",
+	"powers": [
+	"phnx:copperbot/charge_low",
+	"phnx:copperbot/charge",
+	"phnx:copperbot/charge_high",
+	"phnx:copperbot/charge_highest",
+	"phnx:copperbot/0percent",
+	"phnx:copperbot/50percent",
+	"phnx:copperbot/99percent",
+	"phnx:copperbot/explode",
+	"phnx:copperbot/resource",
+	"phnx:copperbot/vision_night",
+	"phnx:copperbot/magnet_on_iron",
+	"phnx:copperbot/magnet_on_copper",
+	"phnx:copperbot/magnet_under_iron",
+	"phnx:copperbot/magnet_under_copper",
+	"phnx:copperbot/chosen",
+	"phnx:copperbot/metalbody",
+	"phnx:copperbot/10percent",
+	"phnx:copperbot/20percent",
+	"phnx:copperbot/down",
+	"phnx:copperbot/down_water",
+	"phnx:copperbot/down_hit",
+	"phnx:copperbot/water_vulnerability"
+	],
+	"icon": {
+		"id": "minecraft:copper_ingot"
+	},
+	"order": 10,
+	"impact": 3
+}

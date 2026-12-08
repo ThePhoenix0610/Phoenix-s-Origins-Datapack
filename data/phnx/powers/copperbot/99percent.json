@@ -1,0 +1,44 @@
+{
+    "type": "origins:stacking_status_effect",
+    "name": "Fully Charged",
+    "description": "if your battery at 100% you are harder, better, faster, stronger.",
+    "min_stacks": 0,
+    "max_stacks": 3,
+    "duration_per_stack": 60,
+    "effects": [
+        {
+            "id": "minecraft:regeneration",
+            "amplifier": 2,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": true
+        },
+        {
+            "id": "minecraft:resistance",
+            "amplifier": 1,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": true
+        },
+        {
+            "id": "minecraft:haste",
+            "amplifier": 2,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": true
+        },
+        {
+            "id": "minecraft:strength",
+            "amplifier": 2,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": true
+        }
+    ],
+    "condition": {
+            "type": "origins:resource",
+            "resource": "phnx:copperbot/resource",
+            "comparison": ">=",
+            "compare_to": 90
+        }
+}

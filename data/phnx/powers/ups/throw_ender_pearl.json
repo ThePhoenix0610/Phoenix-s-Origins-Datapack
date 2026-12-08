@@ -1,0 +1,22 @@
+{
+    "name": "Throw Ender pearl",
+    "description": "Throw an Ender pearl every 3 seconds. You won't recieve damage from it.",
+    "type": "origins:fire_projectile",
+    "entity_type": "origins:enderian_pearl",
+    "cooldown": 60,
+    "hud_render": {
+        "should_render": true,
+        "sprite_location": "origins:textures/gui/resource_bar.png",
+        "bar_index": 6
+    },
+    "count": 1,
+    "interval": 0,
+    "start_delay": 0,
+    "speed": 1.5,
+    "divergence": 1,
+    "sound": "minecraft:entity.ender_pearl.throw",
+    "key": {
+        "key": "key.origins.primary_active",
+        "continuous": false
+    }
+}

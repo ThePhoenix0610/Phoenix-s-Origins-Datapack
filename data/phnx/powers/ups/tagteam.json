@@ -1,0 +1,75 @@
+{
+    "name": "Tag Team",
+    "description": "You fight harder when one of your wolves or dogs is nearby. (When near a tamed wolf or dog, gain Strength 1 upon hitting someone)",
+    "type": "origins:self_action_on_hit",
+    "entity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:execute_command",
+                "command": "tag @s add phnx.tagteam_active"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute store result score @s phnx_tt0 run data get entity @s UUID[0]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute store result score @s phnx_tt1 run data get entity @s UUID[1]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute store result score @s phnx_tt2 run data get entity @s UUID[2]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute store result score @s phnx_tt3 run data get entity @s UUID[3]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wolf,distance=..5] if data entity @s Owner store result score @s phnx_tt0 run data get entity @s Owner[0]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wolf,distance=..5] if data entity @s Owner store result score @s phnx_tt1 run data get entity @s Owner[1]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wolf,distance=..5] if data entity @s Owner store result score @s phnx_tt2 run data get entity @s Owner[2]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wolf,distance=..5] if data entity @s Owner store result score @s phnx_tt3 run data get entity @s Owner[3]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wolf,distance=..5] if data entity @s Owner if score @s phnx_tt0 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt0 if score @s phnx_tt1 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt1 if score @s phnx_tt2 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt2 if score @s phnx_tt3 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt3 run effect give @a[tag=phnx.tagteam_active,limit=1] minecraft:strength 5 1"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wildernature:dog,distance=..5] if data entity @s Owner store result score @s phnx_tt0 run data get entity @s Owner[0]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wildernature:dog,distance=..5] if data entity @s Owner store result score @s phnx_tt1 run data get entity @s Owner[1]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wildernature:dog,distance=..5] if data entity @s Owner store result score @s phnx_tt2 run data get entity @s Owner[2]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wildernature:dog,distance=..5] if data entity @s Owner store result score @s phnx_tt3 run data get entity @s Owner[3]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "execute at @s as @e[type=wildernature:dog,distance=..5] if data entity @s Owner if score @s phnx_tt0 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt0 if score @s phnx_tt1 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt1 if score @s phnx_tt2 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt2 if score @s phnx_tt3 = @a[tag=phnx.tagteam_active,limit=1] phnx_tt3 run effect give @a[tag=phnx.tagteam_active,limit=1] minecraft:strength 5 1"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "tag @s remove phnx.tagteam_active"
+            }
+        ]
+    },
+    "cooldown": 1
+}

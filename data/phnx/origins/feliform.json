@@ -1,0 +1,18 @@
+{
+    "name": "Felines",
+    "description": "Mreow!",
+    "powers": [
+        "phnx:downs/8hp",
+        "phnx:downs/carnivore",
+        "phnx:ups/cat_vision",
+        "phnx:ups/fall_immunity",
+        "phnx:ups/scare_creepers",
+        "phnx:ups/sprint_jump",
+        "phnx:ups/velvet_paws"
+    ],
+    "icon": {
+        "id": "minecraft:cat_spawn_egg"
+    },
+    "order": 0,
+    "impact": 1
+}

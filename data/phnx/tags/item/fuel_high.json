@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:coal_block",
+    "minecraft:blaze_powder",
+    "#minecraft:coal_ores",
+    "minecraft:blaze_rod",
+    "minecraft:experience_bottle",
+    "alexsmobs:lava_bottle"
+  ]
+}

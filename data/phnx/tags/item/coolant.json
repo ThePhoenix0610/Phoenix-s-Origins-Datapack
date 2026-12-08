@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#chipped:ice",
+    "#chipped:packed_ice",
+    "#chipped:blue_ice",
+    "#chipped:snow_block",
+    "minecraft:snowball"
+
+  ]
+}

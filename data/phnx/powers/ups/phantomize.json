@@ -1,0 +1,16 @@
+{
+    "name": "Noclip",
+    "description": "\"Ooh fiddlesticks! What now?\". If your hunger bar is high enough, you pass blocks, shift to go down.",
+    "condition": {
+        "type": "origins:food_level",
+        "comparison": ">",
+        "compare_to": 6
+    },
+    "type": "origins:toggle",
+    "active_by_default": true,
+    "key": {
+        "key": "key.origins.primary_active",
+        "continuous": false
+    },
+    "retain_state": false
+}

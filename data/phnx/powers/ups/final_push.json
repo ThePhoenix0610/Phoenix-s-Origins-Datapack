@@ -1,0 +1,15 @@
+{
+    "name": "Final push",
+    "description": "\"I AM THE STORM THAT IS APPROACHING\" upon reaching 6hp of your max health, recieve a +4 base damage boost",
+    "condition": {
+        "type": "origins:health",
+        "comparison": "<=",
+        "compare_to": 6
+    },
+    "type": "origins:modify_attribute",
+    "attribute": "minecraft:generic.attack_damage",
+    "modifier": {
+        "operation": "multiply_base_additive",
+        "amount": 4
+    }
+}

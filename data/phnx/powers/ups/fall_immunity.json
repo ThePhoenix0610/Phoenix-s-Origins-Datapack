@@ -1,0 +1,8 @@
+{
+    "name": "Long Fall Boots",
+    "description": "\"Gentlemen, I give you the Long Fall Boot.\" - Cave Johnson (Immune to fall damage)",
+    "type": "origins:invulnerability",
+    "damage_condition": {
+        "type": "origins:from_falling"
+    }
+}

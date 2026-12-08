@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:logs_that_burn",
+    "#minecraft:coals",
+    "#minecraft:planks",
+    "#c:bookshelves",
+    "#minecraft:wool"
+  ]
+}

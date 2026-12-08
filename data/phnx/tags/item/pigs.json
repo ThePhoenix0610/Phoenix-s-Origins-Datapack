@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:porkchop",
+    "minecraft:cooked_porkchop",
+    "minecraft:rotten_flesh",
+    "farmersdelight:noodle_soup",
+    "farm_and_charm:chicken_wrapped_in_bacon",
+    "farmersdelight:vegetable_noodles",
+    "farmersdelight:bacon",
+    "farmersdelight:cooked_bacon",
+    "farmersdelight:bacon_sandwich",
+    "farmersdelight:barbecue_stick",
+    "farmersdelight:honey_glazed_ham",
+    "farmersdelight:bacon_and_eggs",
+    "candlelight:pasta_with_bolognese",
+    "candlelight:bolognese",
+    "candlelight:pork_ribs",
+    "candlelight:lasagne",
+    "farm_and_charm:bacon",
+    "farm_and_charm:bacon_with_eggs",
+    "farm_and_charm:farmers_breakfast",
+    "farmersdelight:cabbage_rolls"
+  ]
+}

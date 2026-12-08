@@ -1,0 +1,26 @@
+{
+    "name": "Moth",
+    "description": "THE LIGHT! THE LIGHT!",
+    "powers": [
+        "phnx:ups/aerial_combatant",
+        "phnx:ups/beespeed",
+        "phnx:ups/buglife",
+        "phnx:ups/clotheating",
+        "phnx:ups/cocoon",
+        "phnx:ups/elytra",
+        "phnx:ups/launch_into_air",
+        "phnx:ups/velvet_paws",
+        "phnx:downs/6hp",
+        "phnx:downs/armor",
+        "phnx:downs/arthropod",
+        "phnx:downs/beesize",
+        "phnx:downs/fresh_air",
+        "phnx:downs/more_kinetic_damage",
+        "phnx:downs/swimnt"
+    ],
+    "icon": {
+        "id": "tide:elytrout"
+    },
+    "order": 2,
+    "impact": 3
+}

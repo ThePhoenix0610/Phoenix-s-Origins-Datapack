@@ -1,0 +1,13 @@
+{
+    "name": "Forbidden Strength",
+    "description": "Your body is beyond human limitations and comprehension. (+12 damage)",
+    "type": "origins:attribute",
+    "modifier": {
+        "attribute": "minecraft:generic.attack_damage",
+        "operation": "add_value",
+        "name": "",
+        "id": "phnx:strongest",
+        "amount": 12
+    },
+    "update_health": true
+}

@@ -1,0 +1,39 @@
+{
+    "name": "Night Strength",
+    "description": "When exposed to moonlight, your body is invigorated, granting you increased strength. (+2 damage at night, model turns darker if phantom)",
+    "type": "origins:multiple",
+    "key0": {
+        "condition": {
+            "inverted": true,
+            "type": "origins:daytime"
+        },
+        "type": "origins:conditioned_attribute",
+        "modifier": {
+            "attribute": "minecraft:generic.attack_damage",
+            "operation": "add_value",
+            "id": "phnx:strong_in_moonlight",
+            "amount": 2
+        },
+        "tick_rate": 20,
+        "update_health": true
+    },
+    "key1": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:origin",
+                    "origin": "phnx:phantom"
+                },
+                {
+                    "inverted": true,
+                    "type": "origins:daytime"
+                }
+            ]
+        },
+        "type": "origins:model_color",
+        "red": 0.35,
+        "green": 0.35,
+        "blue": 0.35
+    }
+}

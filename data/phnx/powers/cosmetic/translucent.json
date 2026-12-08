@@ -1,0 +1,6 @@
+{
+    "name": "Transparent",
+    "description": "ha! just like my parents! ... if I had any *sobs*",
+    "type": "origins:model_color",
+    "alpha": 0.75
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cookie",
+    "minecraft:cake",
+    "minecraft:honey_bottle",
+    "farmersdelight:cake_slice",
+    "farmersdelight:apple_pie_slice",
+    "farmersdelight:sweet_berry_cheesecake_slice",
+    "farmersdelight:chocolate_pie_slice",
+    "farmersdelight:pumpkin_pie_slice",
+    "farmersdelight:sweet_berry_cookie",
+    "farmersdelight:honey_cookie",
+    "farmersdelight:melon_popsicle",
+    "farmersdelight:glow_berry_custard",
+    "farmersdelight:honey_glazed_ham",
+    "farm_and_charm:grandmothers_strawberry_cake",
+    "farm_and_charm:oat_pancake",
+    "farm_and_charm:oatmeal_with_strawberries"
+  ]
+}

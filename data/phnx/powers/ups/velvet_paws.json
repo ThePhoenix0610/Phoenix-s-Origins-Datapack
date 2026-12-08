@@ -1,0 +1,19 @@
+{
+    "name": "Soft walking",
+    "description": "Your paws are soft and fluffy, allowing you to walk without making a sound and preventing fall death.",
+    "type": "origins:multiple",
+    "key0": {
+        "type": "origins:prevent_game_event",
+        "event": "minecraft:step"
+    },
+    "key1": {
+        "type": "origins:prevent_game_event",
+        "event": "minecraft:hit_ground"
+    },
+    "key2": {
+        "type": "origins:prevent_death",
+        "damage_condition": {
+            "type": "origins:from_falling"
+        }
+    }
+}

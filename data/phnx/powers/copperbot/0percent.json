@@ -1,0 +1,71 @@
+{
+    "hidden": true,
+    "type": "origins:multiple",
+    "0percent1": {
+        "condition": {
+            "type": "origins:resource",
+            "resource": "phnx:copperbot/resource",
+            "comparison": "<",
+            "compare_to": 2
+        },
+        "type": "origins:stacking_status_effect",
+        "min_stacks": 0,
+        "max_stacks": 32,
+        "duration_per_stack": 10,
+        "effects": [
+            {
+                "id": "minecraft:blindness",
+                "duration": 100,
+                "amplifier": 0,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+            },
+            {
+                "id": "minecraft:mining_fatigue",
+                "duration": 100,
+                "amplifier": 2,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+            }
+        ]
+    },
+    "0percent2": {
+        "condition": {
+            "type": "origins:resource",
+            "resource": "phnx:copperbot/resource",
+            "comparison": "<",
+            "compare_to": 2
+        },
+        "type": "origins:action_over_time",
+        "interval": 100,
+        "entity_action": {
+            "type": "origins:execute_command",
+            "command": "/scale set pehkui:motion 0.1 @s"
+        }
+    },
+    "0percent3": {
+        "condition": {
+            "type": "origins:resource",
+            "resource": "phnx:copperbot/resource",
+            "comparison": ">",
+            "compare_to": 3
+        },
+        "type": "origins:action_over_time",
+        "interval": 100,
+        "entity_action": {
+            "type": "origins:execute_command",
+            "command": "/scale set pehkui:motion 1 @s"
+        }
+    },
+    "0percent4": {
+        "condition": {
+            "type": "origins:resource",
+            "resource": "phnx:copperbot/resource",
+            "comparison": "==",
+            "compare_to": 0
+        },
+        "type": "origins:shaking"
+    }
+}
