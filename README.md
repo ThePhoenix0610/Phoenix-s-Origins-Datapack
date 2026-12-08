@@ -23,6 +23,24 @@ The datapack includes origins such as:
 
 (Notes: None of the origins spawn in the nether, Balance changes will take place from now and then alongside fixes, any error that you find please put it on the "issues" tab)
 
+## Dependencies
+- Pehkui
+- Alex’s Mobs
+- Beachparty
+- Candlelight
+- Chipped
+- Critters and Companions
+- [Let’s Do] Farm & Charm
+- Farmer’s Delight
+- Friends & Foes
+- HerbalBrews
+- Hybrid Aquatic
+- Meadow
+- Simple Hats
+- Supplementaries
+- Tide
+- WilderNature
+
 ## Credits
 - The original Origins mod team for making it (Apace, eggohito and thatrobin)
 - Thanks to Elliot/UrbanDriver for the idea of the slow creative flight bee
