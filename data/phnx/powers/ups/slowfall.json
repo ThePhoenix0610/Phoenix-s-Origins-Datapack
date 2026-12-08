@@ -1,0 +1,17 @@
+{
+    "name": "Slow Fall",
+    "description": "you fall gracefully and slowly",
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+        "type": "origins:apply_effect",
+        "effect": {
+            "effect": "minecraft:slow_falling",
+            "duration": 260,
+            "amplifier": 0,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": false
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stick",
+    "minecraft:bone",
+    "minecraft:bone_block",
+    "minecraft:bamboo",
+    "minecraft:leather",
+    "minecraft:grass",
+    "#minecraft:wool"
+  ]
+}

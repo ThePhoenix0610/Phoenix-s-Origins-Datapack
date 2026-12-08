@@ -1,0 +1,10 @@
+{
+    "name": "Tag Team",
+    "description": "You fight harder when a wolf is nearby. (When near a wolf, gain Strength 1 upon hitting someone)",
+    "type": "origins:self_action_on_hit",
+    "entity_action": {
+        "type": "origins:execute_command",
+        "command": "execute as @s if entity @e[type=wolf,sort=nearest,limit=1,distance=..5] run effect give @s minecraft:strength 3 0"
+    },
+    "cooldown": 1
+}

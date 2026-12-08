@@ -1,0 +1,20 @@
+{
+    "name": "Slimeling",
+    "description": "Boing! Boing! Boing!",
+    "powers": [
+    "phnx:ups/bouncy",
+    "phnx:ups/launch",    
+    "phnx:ups/sizedown",
+    "phnx:ups/better_jump",
+    "phnx:downs/8hp",
+    "phnx:downs/swimnt",
+    "phnx:cosmetic/slime_skin"
+    
+
+  ],
+    "icon": {
+        "item": "minecraft:slime_block"
+    },
+    "order": 1,
+    "impact": 2
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Quick Feets",
+    "description": "Wow! Gotta go fast! you now run 2x faster",
+    "type": "origins:modify_attribute",
+    "attribute": "minecraft:generic.movement_speed",
+    "modifier": {
+        "operation": "multiply_base_multiplicative",
+        "value": 0.1,
+        "name": "Quick Feets"
+    }
+}

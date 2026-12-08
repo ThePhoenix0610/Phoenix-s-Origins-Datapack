@@ -1,0 +1,19 @@
+{
+    "name": "Family Matters",
+    "description": "Piglins do not attack you (excluding Brutes)",
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:execute_command",
+                "command": "team join piglin @e[distance=..10,type=minecraft:piglin,team=!piglin]"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "team join piglin @s"
+            }
+        ]
+    }
+}

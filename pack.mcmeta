@@ -1,0 +1,10 @@
+{
+    "pack": {
+        "name": "Phnx",
+        "id": "phnx",
+        "meta": "Phnx",
+        "version": "1.0.0",
+        "pack_format": 15,
+        "description": "depends on vanilla backport"
+    }
+}

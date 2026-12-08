@@ -1,0 +1,35 @@
+{
+    "name": "Launch",
+    "description": "Your gelatinous body allows you to launch yourself into the air",
+    "type": "origins:active_self",
+    "entity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:add_velocity",
+                "y": 1.3,
+                "space": "world",
+                "client": true,
+                "server": true
+            },
+            {
+                "type": "origins:spawn_particles",
+                "count": 35,
+                "force": true,
+                "spread": {
+                    "x": 2,
+                    "y": 0,
+                    "z": 2
+                }
+            }
+        ]
+    },
+    "cooldown": 200,
+    "hud_render": {
+        "should_render": true,
+        "bar_index": 5
+    },
+    "key": {
+        "key": "key.origins.secondary_active"
+    }
+}

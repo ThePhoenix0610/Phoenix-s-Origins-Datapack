@@ -1,0 +1,44 @@
+{
+    "name": "Lava Swim",
+    "description": "\"Nothing better than showering in the surface of the sun\" you are now able to swim in lava the same way and speed as merlings do on water.",
+    "type": "origins:multiple",
+    "key_0": {
+        "condition": {
+            "inverted": false,
+            "type": "origins:fluid_height",
+            "fluid": "minecraft:lava",
+            "comparison": ">",
+            "compare_to": 0
+        },
+        "type": "origins:swimming"
+    },
+    "key_1": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:submerged_in",
+                    "fluid": "minecraft:lava"
+                },
+                {
+                    "inverted": true,
+                    "type": "origins:sneaking"
+                },
+                {
+                    "inverted": true,
+                    "type": "origins:swimming"
+                }
+            ]
+        },
+        "type": "origins:action_over_time",
+        "interval": 1,
+        "entity_action": {
+            "type": "origins:add_velocity",
+            "y": 0.04,
+            "space": "world",
+            "client": true,
+            "server": true,
+            "set": true
+        }
+    }
+}

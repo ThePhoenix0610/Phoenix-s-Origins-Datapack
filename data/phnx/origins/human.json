@@ -1,0 +1,11 @@
+{
+    "name": "Human",
+    "description": "Huh... you get to choose from all of these options and you decide the human? ... now that's bold... I like you!",
+    "powers": [
+    ],
+    "icon": {
+        "item": "minecraft:player_head"
+    },
+    "order": 1,
+    "impact": 0
+}

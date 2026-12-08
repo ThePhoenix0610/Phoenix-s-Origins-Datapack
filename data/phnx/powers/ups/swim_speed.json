@@ -1,0 +1,12 @@
+{
+    "name": "Swim speed",
+    "description": "Your feet move faster when swimming reaching some speeds never seen before!",
+    "type": "origins:attribute",
+    "modifier": {
+        "attribute": "additionalentityattributes:water_speed",
+        "operation": "multiply_base",
+        "value": 1.5,
+        "name": "Additional swim speed"
+    },
+    "update_health": true
+}

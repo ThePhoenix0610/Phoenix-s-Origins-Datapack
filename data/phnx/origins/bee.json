@@ -1,0 +1,23 @@
+{
+    "name": "Bee",
+    "description": "Buzz Buzz MF!",
+    "powers": [
+        "phnx:downs/6hp",
+        "phnx:downs/water_vulnerability",
+        "phnx:downs/arthropod",
+        "phnx:downs/beesize",
+        "phnx:downs/armor",
+        "phnx:ups/fall_immunity",
+        "phnx:ups/velvet_paws",
+        "phnx:ups/stinger",
+        "phnx:ups/levitation",
+        "phnx:ups/buglife",
+        "phnx:ups/launch_into_air",
+        "phnx:ups/beespeed"
+    ],
+    "icon": {
+        "item": "mincraft:beehive"
+    },
+    "order": 2,
+    "impact": 3
+}

@@ -1,0 +1,186 @@
+{
+    "type": "origins:multiple",
+    "name": "Delicate walking",
+    "description": "you are light enough that you won't break the tension of the snow when you walk",
+    "badges": [],
+    "immune": {
+        "type": "origins:invulnerability",
+        "damage_condition": {
+            "type": "origins:name",
+            "name": "freeze"
+        }
+    },
+    "powder-sight": {
+        "type": "origins:modify_camera_submersion",
+        "to": "none",
+        "condition": {
+            "type": "origins:in_block_anywhere",
+            "comparison": ">",
+            "compare_to": 0,
+            "block_condition": {
+                "type": "origins:block",
+                "block": "minecraft:powder_snow"
+            }
+        }
+    },
+    "powder-night": {
+        "type": "origins:night_vision",
+        "strength": 0.5,
+        "condition": {
+            "type": "origins:in_block",
+            "block_condition": {
+                "type": "origins:offset",
+                "y": 1,
+                "condition": {
+                    "type": "origins:block",
+                    "block": "minecraft:powder_snow"
+                }
+            }
+        }
+    },
+    "powder-phase": {
+        "type": "origins:phasing",
+        "render_type": "none",
+        "block_condition": {
+            "type": "origins:block",
+            "block": "minecraft:powder_snow"
+        }
+    },
+    "powder-grounded": {
+        "type": "origins:grounded",
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:in_block",
+                    "block_condition": {
+                        "type": "origins:block",
+                        "block": "minecraft:powder_snow"
+                    }
+                },
+                {
+                    "type": "origins:equipped_item",
+                    "inverted": true,
+                    "equipment_slot": "feet",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_boots"
+                        }
+                    }
+                },
+                {
+                    "type": "origins:sneaking",
+                    "inverted": true
+                }
+            ]
+        }
+    },
+    "powder-hover": {
+        "type": "origins:modify_velocity",
+        "axes": ["y"],
+        "modifier": {
+            "value": 0,
+            "operation": "set_total"
+        },
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:in_block",
+                    "block_condition": {
+                        "type": "origins:block",
+                        "block": "minecraft:powder_snow"
+                    }
+                },
+                {
+                    "type": "origins:equipped_item",
+                    "inverted": true,
+                    "equipment_slot": "feet",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_boots"
+                        }
+                    }
+                },
+                {
+                    "type": "origins:sneaking",
+                    "inverted": true
+                }
+            ]
+        }
+    },
+    "powder-fall": {
+        "type": "origins:modify_falling",
+        "velocity": 0.01,
+        "take_fall_damage": false,
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:in_block",
+                    "block_condition": {
+                        "type": "origins:block",
+                        "block": "minecraft:powder_snow"
+                    }
+                },
+                {
+                    "type": "origins:equipped_item",
+                    "inverted": true,
+                    "equipment_slot": "feet",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_boots"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "powder-rise": {
+        "type": "origins:active_self",
+        "cooldown": 1,
+        "hud_render": {
+            "should_render": false
+        },
+        "key": {
+            "key": "key.jump",
+            "continuous": true
+        },
+        "entity_action": {
+            "type": "origins:execute_command",
+            "command": "/tp @s ~ ~0.15 ~"
+        },
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:in_block_anywhere",
+                    "comparison": ">",
+                    "compare_to": 0,
+                    "block_condition": {
+                        "type": "origins:block",
+                        "block": "minecraft:powder_snow"
+                    }
+                },
+                {
+                    "type": "origins:equipped_item",
+                    "inverted": true,
+                    "equipment_slot": "feet",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_boots"
+                        }
+                    }
+                },
+                {
+                    "type": "origins:sneaking",
+                    "inverted": true
+                }
+            ]
+        }
+    }
+}

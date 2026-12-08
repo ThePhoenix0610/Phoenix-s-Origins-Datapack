@@ -1,0 +1,17 @@
+{
+    "name": "Enderling",
+    "description": "Like an enderman!",
+    "powers": [
+        "phnx:ups/throw_ender_pearl",
+        "phnx:downs/water_vulnerability",
+        "phnx:downs/pumpkin_hate",
+        "phnx:ups/extra_reach",
+        "phnx:ups/12hp",
+        "phnx:cosmetic/ender_particles"
+    ],
+    "icon": {
+        "item": "minecraft:ender_pearl"
+    },
+    "order": 1,
+    "impact": 2
+}

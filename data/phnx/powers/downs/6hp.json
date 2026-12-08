@@ -1,0 +1,12 @@
+{
+    "name": "Glass House",
+    "description": "Eesh! only 6 hearts? someone really doesn't know how to balance these things... oh right",
+    "type": "origins:attribute",
+    "modifier": {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "addition",
+        "value": -8,
+        "name": "Fragile health reduction"
+    },
+    "update_health": true
+}

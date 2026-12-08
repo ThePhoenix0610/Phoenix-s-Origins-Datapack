@@ -1,0 +1,78 @@
+{
+    "name": "Concrete Feet",
+    "description": "Oh look a river! ... Oh look! the bottom of the river!",
+    "type": "origins:multiple",
+    "standing": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "inverted": true,
+                    "type": "origins:sneaking"
+                },
+                {
+                    "type": "origins:fluid_height",
+                    "fluid": "minecraft:water",
+                    "comparison": ">",
+                    "compare_to": 0
+                },
+                {
+                    "inverted": true,
+                    "type": "origins:creative_flying"
+                }
+            ]
+        },
+        "type": "origins:modify_velocity",
+        "modifier": {
+            "operation": "max_base",
+            "value": -0.025
+        },
+        "axes": [
+            "y"
+        ]
+    },
+    "sneaking": {
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:sneaking"
+                },
+                {
+                    "type": "origins:fluid_height",
+                    "fluid": "minecraft:water",
+                    "comparison": ">=",
+                    "compare_to": 0
+                },
+                {
+                    "inverted": true,
+                    "type": "origins:creative_flying"
+                }
+            ]
+        },
+        "type": "origins:modify_velocity",
+        "modifier": {
+            "operation": "max_base",
+            "value": -0.225
+        },
+        "axes": [
+            "y"
+        ]
+    },
+    "stepheight": {
+        "condition": {
+            "type": "origins:fluid_height",
+            "fluid": "minecraft:water",
+            "comparison": ">",
+            "compare_to": 0
+        },
+        "type": "origins:conditioned_attribute",
+        "modifier": {
+            "attribute": "forge:step_height_addition",
+            "operation": "addition",
+            "value": 1.5
+        },
+        "tick_rate": 20,
+        "update_health": true
+    }
+}

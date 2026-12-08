@@ -1,0 +1,155 @@
+{
+    "name": "Smoker",
+    "description": "When hit, you have a chance to blind, weaken or poison the one who attacked you.",
+    "type": "origins:multiple",
+    "key0": {
+        "type": "origins:action_when_hit",
+        "bientity_action": {
+            "type": "origins:actor_action",
+            "action": {
+                "type": "origins:chance",
+                "chance": 0.25,
+                "action": {
+                    "type": "origins:and",
+                    "actions": [
+                        {
+                            "type": "origins:apply_effect",
+                            "effect": {
+                                "effect": "minecraft:poison",
+                                "duration": 100,
+                                "amplifier": 9,     
+                                "show_particles": true,
+                                "show_icon": true
+                            }
+                        },
+                        {
+                            "type": "origins:spawn_particles",
+                            "particle": "minecraft:spore_blossom_air",
+                            "count": 75,
+                            "speed": 0,
+                            "force": true,
+                            "spread": {
+                                "x": 0.5,
+                                "y": 1,
+                                "z": 0.5
+                            }
+                        },
+                        {
+                            "type": "origins:spawn_particles",
+                            "particle": "minecraft:smoke",
+                            "count": 75,
+                            "speed": 0,
+                            "force": true,
+                            "spread": {
+                                "x": 0.5,
+                                "y": 1,
+                                "z": 0.5
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "cooldown": 1
+    },
+    "key1": {
+        "type": "origins:action_when_hit",
+        "bientity_action": {
+            "type": "origins:actor_action",
+            "action": {
+                "type": "origins:chance",
+                "chance": 0.25,
+                "action": {
+                    "type": "origins:and",
+                    "actions": [
+                        {
+                            "type": "origins:apply_effect",
+                            "effect": {
+                                "effect": "minecraft:weakness",
+                                "duration": 100,
+                                "amplifier": 1,
+                                "show_particles": true,
+                                "show_icon": true
+                            }
+                        },
+                        {
+                            "type": "origins:spawn_particles",
+                            "particle": "minecraft:ash",
+                            "count": 75,
+                            "speed": 0,
+                            "force": true,
+                            "spread": {
+                                "x": 0.5,
+                                "y": 1,
+                                "z": 0.5
+                            }
+                        },
+                        {
+                            "type": "origins:spawn_particles",
+                            "particle": "minecraft:smoke",
+                            "count": 75,
+                            "speed": 0,
+                            "force": true,
+                            "spread": {
+                                "x": 0.5,
+                                "y": 1,
+                                "z": 0.5
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "cooldown": 1
+    },
+    "key2": {
+        "type": "origins:action_when_hit",
+        "bientity_action": {
+            "type": "origins:actor_action",
+            "action": {
+                "type": "origins:chance",
+                "chance": 0.35,
+                "action": {
+                    "type": "origins:and",
+                    "actions": [
+                        {
+                            "type": "origins:apply_effect",
+                            "effect": {
+                                "effect": "minecraft:blindness",
+                                "duration": 200,
+                                "amplifier": 1,
+                                "show_particles": true,
+                                "show_icon": true
+                            }
+                        },
+                        {
+                            "type": "origins:spawn_particles",
+                            "particle": "minecraft:squid_ink",
+                            "count": 15,
+                            "speed": 0,
+                            "force": true,
+                            "spread": {
+                                "x": 0.5,
+                                "y": 1,
+                                "z": 0.5
+                            }
+                        },
+                        {
+                            "type": "origins:spawn_particles",
+                            "particle": "minecraft:smoke",
+                            "count": 75,
+                            "speed": 0,
+                            "force": true,
+                            "spread": {
+                                "x": 0.5,
+                                "y": 1,
+                                "z": 0.5
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "cooldown": 1
+    }
+}

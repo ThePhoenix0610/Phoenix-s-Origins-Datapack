@@ -1,0 +1,41 @@
+{
+    "name": "Herbivore",
+    "description": "Your stomach seems to be... picky, you can only eat non-meat based food.",
+    "type": "origins:prevent_item_use",
+    "item_condition": {
+        "type": "origins:and",
+        "conditions": [
+            {
+                "inverted": false,
+                "type": "origins:ingredient",
+                "ingredient": {
+                    "tag": "phnx:carnivore"
+                }
+            },
+            {
+                "inverted": true,
+                "type": "origins:ingredient",
+                "ingredient": {
+                    "tag": "phnx:drinkable"
+                }
+            },
+            {
+                "inverted": true,
+                "type": "origins:ingredient",
+                "ingredient": {
+                    "tag": "phnx:sweets"
+                }
+            },
+            {
+                "type": "origins:food"
+            },
+            {
+                "inverted": true,
+                "type": "origins:ingredient",
+                "ingredient": {
+                    "tag": "origins:ignore_diet"
+                }
+            }
+        ]
+    }
+}

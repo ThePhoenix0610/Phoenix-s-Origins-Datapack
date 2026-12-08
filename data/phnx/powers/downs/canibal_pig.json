@@ -1,0 +1,50 @@
+{
+    "name": "Cannibalism",
+    "description": "\"YOU MONSTER!!\" (You get debuffed upon consuming anything pig related)",
+    "type": "origins:action_on_item_use",
+    "entity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:apply_effect",
+                "effects": [
+                    {
+                        "effect": "minecraft:weakness",
+                        "duration": 300,
+                        "amplifier": 0,
+                        "show_particles": true,
+                        "show_icon": true
+                    },
+                    {
+                        "effect": "born_in_chaos_v1:rotten_smell",
+                        "duration": 400,
+                        "amplifier": 0,
+                        "show_particles": true,
+                        "show_icon": true
+                    },
+                    {
+                        "effect": "born_in_chaos_v1:intoxication",
+                        "duration": 300,
+                        "amplifier": 0,
+                        "show_particles": true,
+                        "show_icon": true
+                    }
+                ]
+            },
+            {
+                "type": "origins:play_sound",
+                "sound": "minecraft:entity.zombie_villager.cure",
+                "volume": 0.5,
+                "pitch": 1
+            }
+        ]
+    },
+    "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+            "tag": "phnx:pigs"
+        }
+    },
+    "trigger": "finish",
+    "priority": 1
+}

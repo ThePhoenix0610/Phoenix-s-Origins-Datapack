@@ -1,0 +1,21 @@
+{
+    "origins": [
+        "phnx:feliform",
+        "phnx:phantom",
+        "phnx:enderling",
+        "phnx:human",
+        "phnx:elytrian",
+        "phnx:merling",
+        "phnx:canine",
+        "phnx:slimeling",
+        "phnx:piglin",
+        "phnx:blazeborn",
+        "phnx:myconid",
+        "phnx:inchling",
+        "phnx:bee",
+        "phnx:undead"
+    ],
+    "enabled": true,
+    "replace": true,
+    "allow_random": true
+}

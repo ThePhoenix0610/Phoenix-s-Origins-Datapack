@@ -1,0 +1,13 @@
+{
+    "name": "Sprint Jump",
+    "description": "Boing! Boing! and... I ran out of hunger.",
+    "condition": {
+        "type": "origins:sprinting"
+    },
+    "type": "origins:modify_jump",
+    "modifier": {
+        "operation": "multiply_base",
+        "value": 0.5,
+        "name": "Bonus jump force while sprinting"
+    }
+}

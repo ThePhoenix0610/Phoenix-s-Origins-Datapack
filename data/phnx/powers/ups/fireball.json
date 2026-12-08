@@ -1,0 +1,27 @@
+{
+    "name": "Fireball",
+    "description": "\"Caputus Crepitus\"! (Fire 2 fireballs towards where you are looking at)",
+    "type": "origins:fire_projectile",
+    "entity_type": "minecraft:fireball",
+    "cooldown": 120,
+    "hud_render": {
+        "should_render": true,
+        "sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
+        "bar_index": 7
+    },
+    "count": 2,
+    "interval": 15,
+    "start_delay": 0,
+    "speed": 1.5,
+    "divergence": 1,
+    "sound": "minecraft:entity.blaze.shoot",
+    "tag": "{ExplosionPower:2b}",
+    "key": {
+        "key": "key.origins.primary_active",
+        "continuous": true
+    },
+    "projectile_action": {
+        "type": "origins:execute_command",
+        "command": "/execute as @e[type=minecraft:fireball,distance=..5, sort=nearest,limit=1] run scale set pehkui:base 0.5"
+    }
+}

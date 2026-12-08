@@ -1,0 +1,20 @@
+{
+    "name": "Undead",
+    "description": "Spooky Scary Skeletons!",
+    "powers": [
+        
+        "phnx:downs/carnivore",
+        "phnx:downs/swimnt",
+        "phnx:downs/sunburn",
+        "phnx:downs/slowdown",
+        "phnx:ups/undead_res",
+        "phnx:ups/strong_in_moonlight",
+        "phnx:ups/sturdy",
+        "phnx:ups/final_push"
+    ],
+    "icon": {
+        "item": "born_in_chaos_v1:spirit_guideicon"
+    },
+    "order": 0,
+    "impact": 3
+}

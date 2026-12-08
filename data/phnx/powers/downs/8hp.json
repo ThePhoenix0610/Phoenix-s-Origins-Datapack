@@ -1,0 +1,12 @@
+{
+    "name": "Ailing",
+    "description": "Your heart doesn't seem to be as bigger as the others, making you have less hp",
+    "type": "origins:attribute",
+    "modifier": {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "addition",
+        "value": -4,
+        "name": "Soft Shell"
+    },
+    "update_health": true
+}

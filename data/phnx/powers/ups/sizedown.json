@@ -1,0 +1,121 @@
+{
+    "name": "Size Shift",
+    "description": "\"It's morbin- wait... wrong superhero\" toggle between tiny and normal sized",
+    "type": "origins:multiple",
+    "sizemod": {
+        "type": "origins:active_self",
+        "entity_action": {
+            "type": "origins:if_else",
+            "condition": {
+                "type": "origins:resource",
+                "resource": "*:*_resource",
+                "comparison": "==",
+                "compare_to": 1
+            },
+            "if_action": {
+                "type": "origins:modify_resource",
+                "resource": "*:*_resource",
+                "modifier": {
+                    "operation": "set_total",
+                    "value": 0
+                }
+            },
+            "else_action": {
+                "type": "origins:modify_resource",
+                "resource": "*:*_resource",
+                "modifier": {
+                    "operation": "set_total",
+                    "value": 1
+                }
+            }
+        },
+        "cooldown": 30,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+            "bar_index": 21
+        },
+        "key": "primary"
+    },
+    "resource": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 1,
+        "start_value": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+            "bar_index": 10
+        },
+        "min_action": {
+            "type": "origins:and",
+            "actions": [
+                {
+                    "type": "origins:execute_command",
+                    "command": "/scale easing set pehkui:base pehkui:sine_in_out @s"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "/playsound minecraft:entity.player.breath master @s ~ ~ ~ 1 1"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "/scale set pehkui:base 0.5 @s"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "/scale set pehkui:motion 1.5 @s"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "attribute @s minecraft:air_drag_modifier base set 0"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "attribute @s minecraft:bounciness base set 1"
+                }
+            ]
+        },
+        "max_action": {
+            "type": "origins:and",
+            "actions": [
+                {
+                    "type": "origins:execute_command",
+                    "command": "/scale easing set pehkui:base pehkui:elastic_in_out @s"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "/playsound minecraft:entity.zombie_villager.converted master @s ~ ~ ~ 1 1.2"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "/scale set pehkui:base 1 @s"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "/scale set pehkui:motion 1 @s"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "attribute @s minecraft:bounciness base set 0.8"
+                },
+                {
+                    "type": "origins:execute_command",
+                    "command": "attribute @s minecraft:air_drag_modifier base set 1"
+                }
+            ]
+        }
+    },
+    "sizereset": {
+        "type": "origins:action_on_callback",
+        "entity_action_chosen": {
+            "type": "origins:execute_command",
+            "command": "/scale set pehkui:base 1 @s"
+        },
+        "execute_chosen_when_orb": true,
+        "entity_action_lost": {
+            "type": "origins:execute_command",
+            "command": "scale reset @s"
+        }
+    }
+}

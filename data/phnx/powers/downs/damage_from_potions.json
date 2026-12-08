@@ -1,0 +1,22 @@
+{
+    "name": "No refreshments",
+    "description": "\"Doppio VS Risotto 1m23s\" You get damage from drinking any drinkable food.",
+    "type": "origins:action_on_item_use",
+    "entity_action": {
+        "type": "origins:damage",
+        "amount": 4,
+        "source": {
+            "name": "no_water_for_gills",
+            "bypasses_armor": true,
+            "unblockable": true
+        }
+    },
+    "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+            "tag": "phnx:drinkable"
+        }
+    },
+    "trigger": "finish",
+    "priority": 0
+}

@@ -1,0 +1,23 @@
+{
+    "name": "Gravity’s Favorite",
+    "description": "The ground and you have an unhealthy relationship. making you take more damage when you crash onto things",
+    "type": "origins:modify_damage_taken",
+    "damage_condition": {
+        "type": "origins:or",
+        "conditions": [
+            {
+                "type": "origins:name",
+                "name": "fall"
+            },
+            {
+                "type": "origins:name",
+                "name": "flyIntoWall"
+            }
+        ]
+    },
+    "modifier": {
+        "operation": "multiply_base",
+        "value": 1.5,
+        "name": "More kinetic damage taken"
+    }
+}

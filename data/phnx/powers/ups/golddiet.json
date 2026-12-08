@@ -1,0 +1,34 @@
+{
+    "name": "Golden diet",
+    "description": "\"Yo this shit bussin' \" (Upon eating golden food, get extra saturation + speed)",
+    "type": "origins:action_on_item_use",
+    "entity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:feed",
+                "food": 4,
+                "saturation": 4
+            },
+            {
+                "type": "origins:apply_effect",
+                "effect": {
+                    "effect": "minecraft:speed",
+                    "duration": 300,
+                    "amplifier": 0,
+                    "is_ambient": true,
+                    "show_particles": false,
+                    "show_icon": true
+                }
+            }
+        ]
+    },
+    "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+            "tag": "phnx:goldfood"
+        }
+    },
+    "trigger": "finish",
+    "priority": 1
+}

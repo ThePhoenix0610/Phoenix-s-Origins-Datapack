@@ -1,0 +1,20 @@
+{
+    "name": "Extra Reach",
+    "description": "You get extra reach in general (1.5 blocks).",
+    "type": "origins:attribute",
+    "modifiers": [
+        {
+            "attribute": "forge:block_reach",
+            "operation": "addition",
+            "value": 1.5,
+            "name": "Extra Reach block reach"
+        },
+        {
+            "attribute": "forge:entity_reach",
+            "operation": "addition",
+            "value": 1.5,
+            "name": "Extra Reach attack reach"
+        }
+    ],
+    "update_health": true
+}

@@ -1,0 +1,48 @@
+{
+    "name": "Tiny",
+    "description": "way to small to ride this one (scaled down to be only 65% of normal size)",
+    "type": "origins:action_on_callback",
+    "entity_action_chosen": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:execute_command",
+                "command": "scale set pehkui:base 0.65 @s"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "scale set pehkui:motion 1.3 @s"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "scale set pehkui:step_height 1.09 @s"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "scale persist set true @s"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "attribute @s forge:entity_gravity base set 0.05"
+            }
+        ]
+    },
+    "execute_chosen_when_orb": true,
+    "entity_action_lost": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:execute_command",
+                "command": "attribute @s minecraft:generic.movement_speed base set 0.1"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "scale reset @s"
+            },
+            {
+                "type": "origins:execute_command",
+                "command": "attribute @s forge:entity_gravity base set 0.08"
+            }
+        ]
+    }
+}

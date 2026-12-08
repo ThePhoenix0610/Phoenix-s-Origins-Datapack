@@ -1,0 +1,15 @@
+{
+    "name": "Canine",
+    "description": "Who's a good boy? You are!",
+    "powers": [
+        "phnx:ups/tagteam",
+        "phnx:downs/8hp",
+        "phnx:ups/howl",
+        "phnx:cosmetic/dog"
+    ],
+    "icon": {
+        "item": "minecraft:bone"
+    },
+    "order": 0,
+    "impact": 2
+}

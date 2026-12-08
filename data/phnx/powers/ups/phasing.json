@@ -1,0 +1,28 @@
+{
+    "name": "Phasing",
+    "description": "uh... isn't this just noclip? ... uh... [Insert Flash CW series reference here]",
+    "hidden": true,
+    "condition": {
+        "type": "origins:power_active",
+        "power": "phnx:ups/phantomize"
+    },
+    "type": "origins:phasing",
+    "block_condition": {
+        "type": "origins:in_tag",
+        "tag": "origins:unphasable"
+    },
+    "blacklist": true,
+    "render_type": "blindness",
+    "view_distance": 10,
+    "phase_down_condition": {
+        "type": "origins:and",
+        "conditions": [
+            {
+                "type": "origins:sneaking"
+            },
+            {
+                "type": "origins:on_block"
+            }
+        ]
+    }
+}

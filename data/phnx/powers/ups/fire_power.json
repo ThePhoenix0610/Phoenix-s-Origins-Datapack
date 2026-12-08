@@ -1,0 +1,28 @@
+{
+    "name": "Fire Power",
+    "description": "Your attacks deal extra damage against burning enemies.",
+    "condition": {
+        "type": "origins:and",
+        "conditions": [
+            {
+                "type": "origins:raycast",
+                "distance": 10,
+                "block": false,
+                "entity": true,
+                "shape_type": "visual",
+                "fluid_handling": "any",
+                "hit_bientity_condition": {
+                    "type": "origins:target_condition",
+                    "condition": {
+                        "type": "origins:on_fire"
+                    }
+                }
+            }
+        ]
+    },
+    "type": "origins:modify_damage_dealt",
+    "modifier": {
+        "operation": "addition",
+        "value": 5
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "name": "Stinger",
+    "description": "Yaouch! that hurts! (+ Poison on target when attacking)",
+    "condition": {
+        "type": "origins:equipped_item",
+        "equipment_slot": "mainhand",
+        "item_condition": {
+            "type": "origins:is_damageable"
+        }
+    },
+    "type": "origins:action_on_hit",
+    "bientity_action": {
+        "type": "origins:target_action",
+        "action": {
+            "type": "origins:execute_command",
+            "command": "/effect give @e[distance=..1,limit=1,sort=nearest] minecraft:poison 7 3"
+        }
+    },
+    "cooldown": 0
+}

@@ -1,0 +1,103 @@
+{
+    "name": "Mucormycosis",
+    "description": "\"[Insert spores pun here]\" (When using \"G\" you release a burst of spores that blind (lvl1, 15s), weaken (lvl3 15s) and stun (lvl2 20s) the people nearby you in a 5x5x5 area, 45s cooldown)",
+    "type": "origins:active_self",
+    "entity_action": {
+        "type": "origins:area_of_effect",
+        "radius": 5,
+        "bientity_action": {
+            "type": "origins:actor_action",
+            "action": {
+                "type": "origins:and",
+                "actions": [
+                    {
+                        "type": "origins:area_of_effect",
+                        "radius": 3,
+                        "bientity_action": {
+                            "type": "origins:target_action",
+                            "action": {
+                                "type": "origins:apply_effect",
+                                "effect": {
+                                    "effect": "alexscaves:stunned",
+                                    "duration": 400,
+                                    "amplifier": 1,
+                                    "show_particles": true,
+                                    "show_icon": true
+                                },
+                                "effects": [
+                                    {
+                                        "effect": "minecraft:weakness",
+                                        "duration": 300,
+                                        "amplifier": 2,
+                                        "show_particles": true,
+                                        "show_icon": true
+                                    },
+                                    {
+                                        "effect": "minecraft:blindness",
+                                        "duration": 400,
+                                        "amplifier": 0,
+                                        "show_particles": true,
+                                        "show_icon": true
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "type": "origins:play_sound",
+                        "sound": "minecraft:entity.zombie_villager.cure",
+                        "volume": 1,
+                        "pitch": 2
+                    },
+                    {
+                        "type": "origins:spawn_particles",
+                        "particle": "alexscaves:acid_bubble",
+                        "count": 20,
+                        "speed": 0.1,
+                        "spread": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                        },
+                        "offset_y": 0
+                    },
+                    {
+                        "type": "origins:spawn_particles",
+                        "particle": {
+                            "type": "alexscaves:big_block_dust",
+                            "params": "minecraft:skeleton_skull"
+                        },
+                        "count": 20,
+                        "speed": 1,
+                        "force": true,
+                        "spread": {
+                            "x": 0.1,
+                            "y": 0.1,
+                            "z": 0.1
+                        },
+                        "offset_y": 1
+                    },
+                    {
+                        "type": "origins:spawn_particles",
+                        "particle": "biomesoplenty:pus",
+                        "count": 30,
+                        "speed": 2,
+                        "spread": {
+                            "x": 0.1,
+                            "y": 0.1,
+                            "z": 0.1
+                        },
+                        "offset_y": 1
+                    }
+                ]
+            }
+        }
+    },
+    "cooldown": 120,
+    "hud_render": {
+        "should_render": true,
+        "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_01.png",
+        "bar_index": 8
+    },
+    "key": "primary"
+}
